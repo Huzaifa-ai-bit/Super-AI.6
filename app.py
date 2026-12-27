@@ -43,7 +43,7 @@ def home():
 
 @app.route("/chat", methods=["POST"])
 def chat():
-    if not GROQ_API_KEY or GROQ_API_KEY == "paste_your_groq_key_here":
+    if not GROQ_API_KEY or GROQ_API_KEY == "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":
         return jsonify({"reply": "⚠️ Please paste your Groq API key into line 12 of app.py and save it."}), 500
 
     data = request.get_json()
